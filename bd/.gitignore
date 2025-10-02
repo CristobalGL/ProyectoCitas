@@ -1,0 +1,26 @@
+# Ignorar archivos compilados de Java
+*.class
+
+# Ignorar archivos temporales de editores
+*.swp
+
+# Archivos de Eclipse
+.classpath
+.project
+.settings/
+
+# Archivos de IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Archivos de Visual Studio Code
+.vscode/
+
+# Archivos de sistema (opcional)
+.DS_Store
+Thumbs.db
+# Ignorar todo el contenido de la carpeta db
+*
+# Pero no ignores el mismo archivo .gitignore
+!.gitignore
